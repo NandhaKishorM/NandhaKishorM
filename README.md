@@ -48,7 +48,7 @@ I am an AI researcher, engineer, and entrepreneur passionate about bridging the 
 * **The Mission:** Stop using slow, hallucinatory 8B+ LLMs for simple reflex decisions (routing, prompt guardrails, triage).
 * **The Solution:** A 421M-parameter bidirectional decision model (**ModernBERT-large** + scratch decision head) trained via **RLCD (Reinforcement Learning for Calibrated Decisions)** using strictly proper scoring rules (log-score + spherical score + ranked probability score).
 * **Key Features:** Evaluates `choice`, `score`, and `noul` (calibrated probabilities) in a single forward pass (~33–38 ms on GPU). Delivers **92.2% accuracy at 50% coverage** for selective automation.
-* [PyPI Package](https://pypi.org/project/laya/) · [Hugging Face Model](https://huggingface.co/convaiinnovations/laya) · [Interactive Space](https://huggingface.co/spaces/convaiinnovations/laya-demo)
+* [PyPI Package](https://pypi.org/project/laya/) · [Hugging Face Model](https://huggingface.co/convaiinnovations/laya) · [Interactive Space](https://huggingface.co/spaces/convaiinnovations/laya-demo) · [Dev.to Article](https://dev.to/nandakishor_m_6cc0adfde9f/i-built-non-autoregressive-decision-models-a-year-ago-then-a-frontier-lab-called-it-a-18me)
 
 ---
 
