@@ -11,6 +11,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-mukkunnoth__n__1-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/a/mukkunnoth_n_1.html)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0921--041X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-0921-041X)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Convai%20Innovations-yellow)](https://huggingface.co/convaiinnovations)
+[![Embedding Space](https://img.shields.io/badge/Embedding%20Space-embedding.in-9a3412)](https://embedding.in)
 [![PyPI](https://img.shields.io/badge/PyPI-Laya-blue?logo=pypi&logoColor=white)](https://pypi.org/project/laya/)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-nandakishorm-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/nandakishorm)
 
@@ -35,6 +36,12 @@ I am an AI researcher, engineer, and entrepreneur passionate about bridging the 
 ---
 
 ## 🌟 Featured Innovations & Open-Source Projects
+
+### 🤝 [Embedding Space](https://embedding.in) - One Coding Style for Your Whole Team
+* **What it is:** An MCP server that makes every teammate's AI coding agent (Claude Code, Codex, Cursor) build the way the lead developer decided.
+* **How it works:** When the lead developer corrects their agent, the rule is saved for the team. Every other agent follows it from the first prompt.
+* **Result:** In our test, new projects followed 18 of 18 team rules with it, against 8 of 18 without.
+* **Try it:** [Get a key](https://platform.embedding.in) · [Docs](https://platform.embedding.in/docs). We never see your code.
 
 ### 🏥 [AI4Cardio](https://huggingface.co/spaces/convaiinnovations/ai4cardio) - Digital Cardiologist for Rural Healthcare
 * **The Mission:** In rural primary health centers, cardiologists are often unavailable during critical golden-hour windows. Acute cardiac events (STEMI) cause ~228 deaths every hour globally.
