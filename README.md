@@ -40,8 +40,8 @@ I am an AI researcher, engineer, and entrepreneur passionate about bridging the 
 ### 🤝 [Embedding Space](https://embedding.in) - One Coding Style for Your Whole Team
 * **What it is:** An MCP server that makes every teammate's AI coding agent (Claude Code, Codex, Cursor) build the way the lead developer decided.
 * **How it works:** When the lead developer corrects their agent, the rule is saved for the team. Every other agent follows it from the first prompt.
-* **Result:** In our test, new projects followed 18 of 18 team rules with it, against 8 of 18 without.
-* **Try it:** [Get a key](https://platform.embedding.in) · [Docs](https://platform.embedding.in/docs). We never see your code.
+* **Result:** In our test (one developer, 12 fresh sessions, one model), new projects followed 18 of 18 team rules with it, against 8 of 18 without shared rules.
+* **Try it:** [Get a key](https://platform.embedding.in) · [Docs](https://platform.embedding.in/docs). We never read your repository.
 
 ### 🏥 [AI4Cardio](https://huggingface.co/spaces/convaiinnovations/ai4cardio) - Digital Cardiologist for Rural Healthcare
 * **The Mission:** In rural primary health centers, cardiologists are often unavailable during critical golden-hour windows. Acute cardiac events (STEMI) cause ~228 deaths every hour globally.
