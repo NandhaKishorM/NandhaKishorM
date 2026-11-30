@@ -37,11 +37,12 @@ I am an AI researcher, engineer, and entrepreneur passionate about bridging the 
 
 ## 🌟 Featured Innovations & Open-Source Projects
 
-### 🤝 [Embedding Space](https://embedding.in) - One Coding Style for Your Whole Team
-* **What it is:** An MCP server that makes every teammate's AI coding agent (Claude Code, Codex, Cursor) build the way the lead developer decided.
-* **How it works:** When the lead developer corrects their agent, the rule is saved for the team. Every other agent follows it from the first prompt.
-* **Result:** In our test (one developer, 12 fresh sessions, one model), new projects followed 18 of 18 team rules with it, against 8 of 18 without shared rules.
-* **Try it:** [Get a key](https://platform.embedding.in) · [Docs](https://platform.embedding.in/docs). We never read your repository.
+### 🧠 [Embedding Space](https://embedding.in) - A Decision Engine That Keeps Learning
+* **What it is:** vega, a decision engine that learns your app's routine decisions from your LLM and from your people, and asks the LLM less and less. Small enough to run on a CPU.
+* **How it works:** Change your LLM client's base URL. vega answers what it is sure of; the rest go to your LLM, and vega learns from each answer. People's corrections teach it too, and a review mode needs no LLM at all.
+* **Results:** On 3,000 customer requests, LLM calls fell from 99% to 40% while answers stayed at the LLM's accuracy. Bank ticket routing: an 81% lower LLM bill at the same accuracy. About 0.7 s a decision on a laptop CPU.
+* **Also:** [Team rules for AI coding agents](https://embedding.in/team-rules): one set of rules for Claude Code, Codex and Cursor, learned from your lead's corrections.
+* **Try it:** [Get a key](https://platform.embedding.in) · [Docs](https://platform.embedding.in/docs) · [Enterprise licence](https://embedding.in/#enterprise) for banks and regulated teams.
 
 ### 🏥 [AI4Cardio](https://huggingface.co/spaces/convaiinnovations/ai4cardio) - Digital Cardiologist for Rural Healthcare
 * **The Mission:** In rural primary health centers, cardiologists are often unavailable during critical golden-hour windows. Acute cardiac events (STEMI) cause ~228 deaths every hour globally.
